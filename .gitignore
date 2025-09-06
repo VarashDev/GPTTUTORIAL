@@ -1,0 +1,57 @@
+# =========================================
+# Python & Django
+# =========================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment folders
+venv/
+env/
+ENV/
+.venv/
+.virtualenv/
+
+# Django stuff
+db.sqlite3
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+
+
+# =========================================
+# IDE / Editor configs
+# =========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================================
+# OS-specific files
+# =========================================
+.DS_Store
+Thumbs.db
+
+# =========================================
+# Render-specific settings
+# =========================================
+
+# Local environment variables
+.env
+*.env
+
+# Gunicorn logs (Render handles logs separately)
+gunicorn.log
+
+# =========================================
+# Node / Frontend (optional, if using JS build tools)
+# =========================================
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
